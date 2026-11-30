@@ -208,7 +208,7 @@ const Home = () => {
               onPress={() => manejarPresion(1, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Alpha)
+                Sim-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
                         {/* <Pressable
@@ -296,7 +296,7 @@ const Home = () => {
         {/*❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️ FAMEH ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️*/}
         <View className="border border-gray-300 rounded-lg overflow-hidden m-1">
           <View className="flex-row bg-white ">
-          <Text className='flex-[4] bg-violet-500 text-white'>4-> FAMEH QQB6%</Text>
+          <Text className='flex-[4] bg-violet-500 text-white'>4-> FAMEH</Text>
           <Text className='flex-[2] bg-violet-800 text-white'></Text>
           <Text className='flex-[2] bg-violet-800 text-white'></Text>
           <Text className='flex-[1] bg-violet-950 text-white'></Text>
@@ -359,7 +359,7 @@ const Home = () => {
               onPress={() => manejarPresion(2, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Alpha)
+                Sim-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-violet-800 font-bold text-gray-800 text-left">
@@ -455,7 +455,7 @@ const Home = () => {
         {/*💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵 RInvAde 💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵*/}
         <View className="border border-gray-300 rounded-lg overflow-hidden m-1">
           <View className="flex-row bg-white ">
-          <Text className='flex-[4] bg-violet-500 text-white'>7-> RInvAuto (QQB6%-Mejora(Algoritmo)-Productos VirtualesTiempoAde)</Text>
+          <Text className='flex-[4] bg-violet-500 text-white'>7-> RInvAutosuficiencia6% (QQB6%-Mejora(Algoritmo)-Productos VirtualesTiempoAde)</Text>
           <Text className='flex-[2] bg-violet-800 text-white'></Text>
           <Text className='flex-[2] bg-violet-800 text-white'></Text>
           <Text className='flex-[1] bg-violet-950 text-white'></Text>
@@ -513,7 +513,7 @@ const Home = () => {
               onPress={() => manejarPresion(3, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Alpha)
+                Sim-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-violet-800 font-bold text-gray-800 text-left">
@@ -597,7 +597,7 @@ const Home = () => {
         {/*🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮 REnstre 🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮🎮*/}
         <View className="border border-gray-300 rounded-lg overflow-hidden m-1">
           <View className="flex-row bg-white ">
-          <Text className='flex-[4] bg-red-500 text-white'>8-> RInvEsp QQB6%</Text>
+          <Text className='flex-[4] bg-red-500 text-white'>8-> RInvAutEsp</Text>
           <Text className='flex-[2] bg-red-800 text-white'></Text>
           <Text className='flex-[2] bg-red-800 text-white'></Text>
           <Text className='flex-[1] bg-red-950 text-white'></Text>
@@ -655,7 +655,7 @@ const Home = () => {
               onPress={() => manejarPresion(4, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Alpha)
+                Sim-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-red-800 font-bold text-gray-800 text-left">
@@ -741,7 +741,7 @@ const Home = () => {
         {/*🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️ RMund 🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️🛩️*/}
         <View className="border border-gray-300 rounded-lg overflow-hidden m-1">
           <View className="flex-row bg-white ">
-          <Text className='flex-[4] bg-red-500 text-white'>9-> RInvMund QQB6%</Text>
+          <Text className='flex-[4] bg-red-500 text-white'>9-> RInvAutMund</Text>
           <Text className='flex-[2] bg-red-800 text-white'></Text>
           <Text className='flex-[2] bg-red-800 text-white'></Text>
           <Text className='flex-[1] bg-red-950 text-white'></Text>
@@ -799,7 +799,7 @@ const Home = () => {
               onPress={() => manejarPresion(5, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Alpha)
+                Sim-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-red-800 font-bold text-gray-800 text-left">
@@ -885,7 +885,7 @@ const Home = () => {
         {/*📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚 Edu 📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚*/}
         <View className="border border-gray-300 rounded-lg overflow-hidden m-1">
           <View className="flex-row bg-white ">
-          <Text className='flex-[4] bg-yellow-700 text-white'>10-> RInvEdu QQB6%</Text>
+          <Text className='flex-[4] bg-yellow-700 text-white'>10-> RInvAutEdu</Text>
           <Text className='flex-[2] bg-yellow-800 text-white'></Text>
           <Text className='flex-[2] bg-yellow-800 text-white'></Text>
           <Text className='flex-[1] bg-yellow-950 text-white'></Text>
@@ -943,7 +943,7 @@ const Home = () => {
               onPress={() => manejarPresion(6, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Alpha)
+                Sim-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-yellow-800 font-bold text-gray-800 text-left">
@@ -1027,7 +1027,7 @@ const Home = () => {
         {/*📱📱📱📱📱📱📱📱📱📱📱📱📱📱📱📱 RTec 📱📱📱📱📱📱📱📱📱📱📱📱📱📱📱📱📱📱📱*/}
         <View className="border border-gray-300 rounded-lg overflow-hidden m-1">
           <View className="flex-row bg-white ">
-          <Text className='flex-[4] bg-yellow-700 text-white'>11-> RInvTec QQB6%</Text>
+          <Text className='flex-[4] bg-yellow-700 text-white'>11-> RInvAutTec</Text>
           <Text className='flex-[2] bg-yellow-800 text-white'></Text>
           <Text className='flex-[2] bg-yellow-800 text-white'></Text>
           <Text className='flex-[1] bg-yellow-950 text-white'></Text>
@@ -1085,7 +1085,7 @@ const Home = () => {
               onPress={() => manejarPresion(7, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Alpha)
+                Sim-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-yellow-800 font-bold text-gray-800 text-left">
@@ -1169,7 +1169,7 @@ const Home = () => {
         {/* 🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 RSal 🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎*/}
         <View className="border border-gray-300 rounded-lg overflow-hidden m-1">
           <View className="flex-row bg-white ">
-          <Text className='flex-[4] bg-green-700 text-white'>12-> RInvSal QQB6%</Text>
+          <Text className='flex-[4] bg-green-700 text-white'>12-> RInvAutSal</Text>
           <Text className='flex-[2] bg-green-800 text-white'></Text>
           <Text className='flex-[2] bg-green-800 text-white'></Text>
           <Text className='flex-[1] bg-green-950 text-white'></Text>
@@ -1227,7 +1227,7 @@ const Home = () => {
               onPress={() => manejarPresion(8, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Alpha)
+                Sim-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-green-800 font-bold text-gray-800 text-left">
@@ -1301,7 +1301,7 @@ const Home = () => {
         {/* 🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀 RDep 🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀🏀*/}
         <View className="border border-gray-300 rounded-lg overflow-hidden m-1">
           <View className="flex-row bg-white ">
-          <Text className='flex-[4] bg-green-700 text-white'>13-> RInvDep QQB6%</Text>
+          <Text className='flex-[4] bg-green-700 text-white'>13-> RInvAutDep</Text>
           <Text className='flex-[2] bg-green-800 text-white'></Text>
           <Text className='flex-[2] bg-green-800 text-white'></Text>
           <Text className='flex-[1] bg-green-950 text-white'></Text>
@@ -1359,7 +1359,7 @@ const Home = () => {
               onPress={() => manejarPresion(9, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Alpha)
+                Sim-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-green-800 font-bold text-gray-800 text-left">
