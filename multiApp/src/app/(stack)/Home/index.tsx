@@ -120,7 +120,7 @@ const Home = () => {
       {/* Encabezado */}
       <View className="border border-white rounded-lg overflow-hidden m-1">
         <Text className="font-bold text-white text-left">
-          Vertical - Mayor Tiempo Posible (Niños) 60%
+          Horizontal - Mayor Tiempo Posible (Niños) 60%
         </Text>
         <View className="flex-row bg-black p-0.5">
           <Text className="flex-[4] font-bold text-white text-left">
@@ -140,7 +140,7 @@ const Home = () => {
         {/*😁😁😁😁😁😁😁😁😁😁😁😁😁😁 ARVDJ 😁😁😁😁😁😁😁😁😁😁😁😁😁😁😁😁😁😁😁*/}
         <View className="border border-gray-300 rounded-lg overflow-hidden m-1">
           <View className="flex-row bg-white ">
-          <Text className='flex-[4] bg-indigo-600 text-white'>1-> RVDJ_EH (Entre semana) QQB60%</Text>
+          <Text className='flex-[4] bg-indigo-600 text-white'>1-> RVDJ_EH QQB Para Mi (Entre semana)60%</Text>
           <Text className='flex-[2] bg-indigo-800 text-white'></Text>
           <Text className='flex-[2] bg-indigo-800 text-white'></Text>
           <Text className='flex-[1] bg-indigo-950 text-white'></Text>
@@ -455,7 +455,7 @@ const Home = () => {
         {/*💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵 RInvAde 💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵💵*/}
         <View className="border border-gray-300 rounded-lg overflow-hidden m-1">
           <View className="flex-row bg-white ">
-          <Text className='flex-[4] bg-violet-500 text-white'>7-> RInvAutosuficiencia6% (QQB6%-Mejora(Algoritmo)-Productos VirtualesTiempoAde)</Text>
+          <Text className='flex-[4] bg-violet-500 text-white'>7-> RInvAutosuficienciaMejor6% (Algoritmo-Productos Virtuales-Ade)</Text>
           <Text className='flex-[2] bg-violet-800 text-white'></Text>
           <Text className='flex-[2] bg-violet-800 text-white'></Text>
           <Text className='flex-[1] bg-violet-950 text-white'></Text>
@@ -588,7 +588,7 @@ const Home = () => {
               //onPress={() => window.open('https://to-do.live.com/tasks/AQMkADAwATMwMAExLWE4YjgtZDg1Yi0wMAItMDAKAC4AAANrK7mAUvpsSp4qAZ6pEuQIAQBboaU5uEAURrf9YGFvrLU4AAAAQpU8-wAAAA==', '_blank')}
               > */}
             <Text className="flex-[1] bg-violet-950 font-bold text-gray-950 text-left">
-              25- Ellos-EmplB (NSegNCon Tmp-Est6) NiMod(Auts)N4%
+              25- Ellos-EmplB (NSegNCon Tmp-Est6) NiMod-LqSeaN4%
             </Text>
               {/* </Pressable> */}
           </View>
@@ -733,7 +733,7 @@ const Home = () => {
             {/* </Pressable> */}
 
             <Text className="flex-[1] bg-red-950 font-bold text-gray-950 text-left">
-              Ellos-Empleo(Tmp-Est6) Ni modo N4%
+              Ellos-Empleo(Tmp-Est6) Ni modo-LqSea N4%
             </Text>
           </View>
         </View>
@@ -877,7 +877,7 @@ const Home = () => {
             {/* </Pressable> */}
 
             <Text className="flex-[1] bg-red-950 font-bold text-gray-950 text-left">
-              Ellos-Empleo(Tmp-Est6) Ni modo N4%
+              Ellos-Empleo(Tmp-Est6) Ni modo-LqSea N4%
             </Text>
           </View>
         </View>
@@ -1018,7 +1018,7 @@ const Home = () => {
               //onPress={() => window.open('https://to-do.live.com/tasks/AQMkADAwATMwMAExLWE4YjgtZDg1Yi0wMAItMDAKAC4AAANrK7mAUvpsSp4qAZ6pEuQIAQBboaU5uEAURrf9YGFvrLU4AAAAQpU8-wAAAA==', '_blank')}
               >
             <Text className="flex-[1] bg-yellow-950 font-bold text-gray-950 text-left">
-              Ellos-Empleo(Tmp-Est6) Ni modo N4%
+              Ellos-Empleo(Tmp-Est6) Ni modo-LqSea N4%
             </Text>
               </Pressable>
           </View>
@@ -1160,7 +1160,7 @@ const Home = () => {
               //onPress={() => window.open('https://to-do.live.com/tasks/AQMkADAwATMwMAExLWE4YjgtZDg1Yi0wMAItMDAKAC4AAANrK7mAUvpsSp4qAZ6pEuQIAQBboaU5uEAURrf9YGFvrLU4AAAAQpU8-wAAAA==', '_blank')}
               >
             <Text className="flex-[1] bg-yellow-950 font-bold text-gray-950 text-left">
-              Ellos-Empleo(Tmp-Est6) Ni modo N4%
+              Ellos-Empleo(Tmp-Est6) Ni modo-LqSea N4%
             </Text>
               </Pressable>
           </View>
@@ -1293,7 +1293,7 @@ const Home = () => {
             </Text>
 
             <Text className="flex-[1] bg-green-950 font-bold text-gray-950 text-left">
-              Ellos-Empleo(Tmp-Est6) Ni modo N4%
+              Ellos-Empleo(Tmp-Est6) Ni modo-LqSea N4%
             </Text>
           </View>
         </View>
@@ -1423,13 +1423,13 @@ const Home = () => {
               RutAuto (Indicadores-Her)
             </Text>
             <Text className="flex-[1] bg-green-950 font-bold text-gray-950 text-left">
-              Ellos-Empleo(Tmp-Est6) Ni modo N4%
+              Ellos-Empleo(Tmp-Est6) Ni modo-LqSea N4%
             </Text>
           </View>
         </View>
 
         <Text className="font-bold text-white text-left">
-           (Horizontal-Sincronizada) - Espiral - Varias veces al día
+           (Vertical-Sincronizada) - Espiral - Varias veces al día
         </Text>
 
         {/* Cambio de red */}
