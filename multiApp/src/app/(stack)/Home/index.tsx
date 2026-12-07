@@ -120,7 +120,7 @@ const Home = () => {
       {/* Encabezado */}
       <View className="border border-white rounded-lg overflow-hidden m-1">
         <Text className="font-bold text-white text-left">
-          Horizontal - Mayor Tiempo Posible (Niños) 60%
+          Horizontal - La vida es corta 60%
         </Text>
         <View className="flex-row bg-black p-0.5">
           <Text className="flex-[4] font-bold text-white text-left">
@@ -165,7 +165,7 @@ const Home = () => {
               onPress={() => reproducirVideoSeleccionado(VIDEOS.Misional)}
             > */}
             <Text className="flex-[2] bg-indigo-800 font-bold text-red-800 text-left'">
-              2- Motivar Cristo (Tranquilo)
+              2- Motivar Cristo (Tranquilo) Felicidad Demás
             </Text>
             {/* </Pressable> */}
             <Text className="flex-[2] bg-indigo-800 font-bold text-red-800 text-left">
@@ -296,7 +296,7 @@ const Home = () => {
         {/*❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️ FAMEH ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️*/}
         <View className="border border-gray-300 rounded-lg overflow-hidden m-1">
           <View className="flex-row bg-white ">
-          <Text className='flex-[4] bg-violet-500 text-white'>4-> FAMEH</Text>
+          <Text className='flex-[4] bg-violet-500 text-white'>4-> FAMEH MayorTiempPos(Mientras son Niños)</Text>
           <Text className='flex-[2] bg-violet-800 text-white'></Text>
           <Text className='flex-[2] bg-violet-800 text-white'></Text>
           <Text className='flex-[1] bg-violet-950 text-white'></Text>
@@ -1432,6 +1432,9 @@ const Home = () => {
            (Vertical-Sincronizada) - Espiral - Varias veces al día
         </Text>
 
+        <Text className="font-bold text-white text-left">
+           (Distraccines Youtube-JuegosVR-Peliculas...N4%)
+        </Text>
         {/* Cambio de red */}
         
         <View className="flex-[2] justify-center items-center p-4 bg-black-100">
