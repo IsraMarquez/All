@@ -1,7 +1,7 @@
-import { useUbicacion } from '@/context/UbicacionContext';
-import { useLocalSearchParams } from 'expo-router';
-import * as Speech from 'expo-speech';
-import { useEffect, useState } from 'react';
+import { useUbicacion } from "@/context/UbicacionContext";
+import { useLocalSearchParams } from "expo-router";
+import * as Speech from "expo-speech";
+import { useEffect, useState } from "react";
 import {
   ActivityIndicator,
   Alert,
@@ -13,10 +13,10 @@ import {
   Text,
   TextInput,
   View,
-} from 'react-native';
+} from "react-native";
 
 const videoUrl =
-  'https://cuauhtemocqro-my.sharepoint.com/personal/ismarquez_ucq_edu_mx/_layouts/15/embed.aspx?UniqueId=6564616f-87a8-47a4-969a-b21ac2772b96&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create';
+  "https://cuauhtemocqro-my.sharepoint.com/personal/ismarquez_ucq_edu_mx/_layouts/15/embed.aspx?UniqueId=6564616f-87a8-47a4-969a-b21ac2772b96&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create";
 
 interface Asset {
   id: number;
@@ -49,8 +49,8 @@ const DetalleClase = () => {
 
   // --- NUEVOS ESTADOS PARA EDICIÓN ---
   const [editandoId, setEditandoId] = useState<number | null>(null);
-  const [nombreEditado, setNombreEditado] = useState('');
-  const [descripcionEditada, setDescripcionEditada] = useState('');
+  const [nombreEditado, setNombreEditado] = useState("");
+  const [descripcionEditada, setDescripcionEditada] = useState("");
   const [assetsEditados, setAssetsEditados] = useState<Asset[]>([]);
   const [guardando, setGuardando] = useState(false);
 
@@ -61,7 +61,7 @@ const DetalleClase = () => {
 
     setTimeout(() => {
       Speech.speak(textoNuevo, {
-        language: 'es-ES',
+        language: "es-ES",
         pitch: 1.0,
         rate: 1.0,
         onDone: () => setEstaLeyendo(false),
@@ -82,7 +82,7 @@ const DetalleClase = () => {
     setNombreEditado(item.nombre);
     // Reemplazamos '@' por saltos de línea reales para editar cómodamente
     setDescripcionEditada(
-      item.descripcion ? item.descripcion.replace(/@/g, '\n') : '',
+      item.descripcion ? item.descripcion.replace(/@/g, "\n") : "",
     );
     // Clonamos los assets para editarlos sin mutar el estado original
     setAssetsEditados(
@@ -92,8 +92,8 @@ const DetalleClase = () => {
 
   const cancelarEdicion = () => {
     setEditandoId(null);
-    setNombreEditado('');
-    setDescripcionEditada('');
+    setNombreEditado("");
+    setDescripcionEditada("");
     setAssetsEditados([]);
   };
 
@@ -106,14 +106,14 @@ const DetalleClase = () => {
   const guardarCambios = async (claseId: number) => {
     setGuardando(true);
     // Volvemos a convertir los saltos de línea a '@' si tu BD lo requiere así
-    const descripcionFormateada = descripcionEditada.replace(/\n/g, '@');
+    const descripcionFormateada = descripcionEditada.replace(/\n/g, "@");
 
     try {
       // Ajusta la ruta (/detalleclase/ o /clases/) según cómo esté configurada tu API
       const response = await fetch(`${ubicacion}/detalleclase/${claseId}`, {
-        method: 'PUT', // O "PATCH", dependiendo de tu backend
+        method: "PUT", // O "PATCH", dependiendo de tu backend
         headers: {
-          'Content-Type': 'application/json',
+          "Content-Type": "application/json",
         },
         body: JSON.stringify({
           nombre: nombreEditado,
@@ -123,7 +123,7 @@ const DetalleClase = () => {
       });
 
       if (!response.ok) {
-        throw new Error('Error al guardar en el servidor');
+        throw new Error("Error al guardar en el servidor");
       }
 
       // Actualizamos la vista local con los nuevos datos
@@ -141,17 +141,17 @@ const DetalleClase = () => {
       );
 
       setEditandoId(null);
-      if (Platform.OS === 'web') {
-        window.alert('Cambios guardados correctamente');
+      if (Platform.OS === "web") {
+        window.alert("Cambios guardados correctamente");
       } else {
-        Alert.alert('Éxito', 'Cambios guardados correctamente');
+        Alert.alert("Éxito", "Cambios guardados correctamente");
       }
     } catch (error) {
-      console.error('Error guardando:', error);
-      if (Platform.OS === 'web') {
-        window.alert('No se pudieron guardar los cambios');
+      console.error("Error guardando:", error);
+      if (Platform.OS === "web") {
+        window.alert("No se pudieron guardar los cambios");
       } else {
-        Alert.alert('Error', 'No se pudieron guardar los cambios');
+        Alert.alert("Error", "No se pudieron guardar los cambios");
       }
     } finally {
       setGuardando(false);
@@ -187,41 +187,46 @@ const DetalleClase = () => {
 
   const rederContent = (tipo_contenido: string, url: string) => {
     switch (tipo_contenido) {
-      case 'GSheets':
+      case "GSheets":
         return (
           <View>
             <iframe src={url} width="100%" height="400px"></iframe>
           </View>
         );
-      case 'Imagen':
+      case "Imagen":
         return (
           <View>
             <Image
               source={{ uri: url }}
-              style={{ width: '100%', height: 300 }}
+              style={{ width: "100%", height: 300 }}
               resizeMode="contain"
             />
           </View>
         );
-      case 'Pdf':
+      case "Pdf":
         return (
           <View>
             <iframe
               src={url}
-              style={{ width: '100%', height: 600 }}
+              style={{ width: "100%", height: 600 }}
               title="Visor de PDF"
             />
           </View>
         );
-      case 'Video':
-        if (Platform.OS === 'web') {
+      case "Video":
+        if (Platform.OS === "web") {
           return (
             <View>
               <iframe
                 src={url}
                 width="100%"
                 height="100%"
-                style={{ border: 'none', maxWidth: '640px', height: '360px' }}
+                style={{
+                  border: "none",
+                  maxWidth: "640px",
+                  height: "360px",
+                  alignSelf: "center",
+                }}
                 allowFullScreen
                 title="Video SharePoint Web"
               />
@@ -229,15 +234,15 @@ const DetalleClase = () => {
           );
         }
         break;
-      case 'Sonido':
-        if (Platform.OS === 'web') {
+      case "Sonido":
+        if (Platform.OS === "web") {
           return (
             <View>
               <iframe
                 src={url}
                 width="100%"
                 height="100%"
-                style={{ border: 'none', maxWidth: '640px', height: '360px' }}
+                style={{ border: "none", maxWidth: "640px", height: "360px" }}
                 allow="autoplay"
               />
             </View>
@@ -252,9 +257,9 @@ const DetalleClase = () => {
   return (
     <View className="flex-1 px-4 pt-3">
       <Text className="text-white font-semibold text-lg mb-2">
-        {nombre?.[0]?.nombre ?? 'Título'}
-        {' -> '}
-        {clases?.[0]?.nombre ?? 'Título'}
+        {nombre?.[0]?.nombre ?? "Título"}
+        {" -> "}
+        {clases?.[0]?.nombre ?? "Título"}
       </Text>
 
       <FlatList
@@ -276,7 +281,7 @@ const DetalleClase = () => {
                         title="Leer en voz alta"
                         color="green"
                         onPress={() =>
-                          hablar(item.descripcion.replace(/@/g, '\n'))
+                          hablar(item.descripcion.replace(/@/g, "\n"))
                         }
                       />
                     ) : (
@@ -290,7 +295,7 @@ const DetalleClase = () => {
                 ) : null}
 
                 {/* Botón de Editar (solo en Web o donde decidas permitirlo) */}
-                {Platform.OS === 'web' && !enEdicion && (
+                {Platform.OS === "web" && !enEdicion && (
                   <View style={styles.botones}>
                     <Button
                       title="Editar contenido"
@@ -345,7 +350,7 @@ const DetalleClase = () => {
                   <View style={styles.filaBotones}>
                     <View style={styles.botones}>
                       <Button
-                        title={guardando ? 'Guardando...' : 'Guardar cambios'}
+                        title={guardando ? "Guardando..." : "Guardar cambios"}
                         color="#16a34a"
                         disabled={guardando}
                         onPress={() => guardarCambios(item.id)}
@@ -372,18 +377,18 @@ const DetalleClase = () => {
                     className="text-justify"
                   >
                     {item.descripcion
-                      ? item.descripcion.replace(/@/g, '\n')
+                      ? item.descripcion.replace(/@/g, "\n")
                       : null}
                   </Text>
-                  <Text>{'\n'}</Text>
+                  <Text>{"\n"}</Text>
 
                   {item.assets.length > 0
                     ? item.assets.map((asset) => (
                         <View key={asset.id}>
-                          {asset.ubicacion && asset.ubicacion.trim() !== ''
+                          {asset.ubicacion && asset.ubicacion.trim() !== ""
                             ? rederContent(asset.tipo, asset.ubicacion)
                             : null}
-                          <Text>{'\n'}</Text>
+                          <Text>{"\n"}</Text>
                         </View>
                       ))
                     : null}
@@ -400,40 +405,40 @@ const DetalleClase = () => {
 export default DetalleClase;
 
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 20, justifyContent: 'center' },
+  container: { flex: 1, padding: 20, justifyContent: "center" },
   texto: { fontSize: 16, marginBottom: 20 },
   filaBotones: {
-    flexDirection: 'row',
+    flexDirection: "row",
     gap: 10,
     marginTop: 10,
-    flexWrap: 'wrap',
+    flexWrap: "wrap",
   },
   botones: {
-    alignSelf: 'flex-start',
+    alignSelf: "flex-start",
     borderRadius: 8,
-    overflow: 'hidden',
+    overflow: "hidden",
   },
   contenedorEdicion: {
     marginTop: 15,
-    backgroundColor: '#1f2937',
+    backgroundColor: "#1f2937",
     padding: 15,
     borderRadius: 8,
   },
   labelEdicion: {
-    color: '#e5e7eb',
-    fontWeight: 'bold',
+    color: "#e5e7eb",
+    fontWeight: "bold",
     marginBottom: 5,
     marginTop: 10,
   },
   input: {
-    backgroundColor: '#000000',
-    color: '#55E620',
+    backgroundColor: "#000000",
+    color: "#55E620",
     padding: 10,
     borderRadius: 6,
     fontSize: 16,
   },
   textArea: {
     minHeight: 620,
-    textAlignVertical: 'top',
+    textAlignVertical: "top",
   },
 });
