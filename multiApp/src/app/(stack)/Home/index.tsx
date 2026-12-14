@@ -120,7 +120,7 @@ const Home = () => {
       {/* Encabezado */}
       <View className="border border-white rounded-lg overflow-hidden m-1">
         <Text className="font-bold text-white text-left">
-          Horizontal - La vida es corta 60%
+          Horizontal - De aquí -> a la muerte -> a la Eternidad 60%
         </Text>
         <View className="flex-row bg-black p-0.5">
           <Text className="flex-[4] font-bold text-white text-left">
@@ -131,7 +131,7 @@ const Home = () => {
             FamExtEH
           </Text>
           <Text className="flex-[1] font-bold text-white text-left">
-            Ellos-Medido N40%
+            Automatizar-Medido N40%
           </Text>
         </View>
       </View>
@@ -1433,7 +1433,7 @@ const Home = () => {
         </Text>
 
         <Text className="font-bold text-white text-left">
-           (Distraccines Youtube-JuegosVR-Peliculas...N4%)
+           Distracciones: (Youtube-JuegosVR-Peliculas...N4%)
         </Text>
         {/* Cambio de red */}
         
