@@ -1430,7 +1430,10 @@ const Home = () => {
 
         <Text className="font-bold text-white text-left">
            (Vertical-Sincronizada) - Espiral - Varias veces al día
-           Necesito ser autosuficiente para no depender de la gente mala
+        </Text>
+        <Text className="font-bold text-white text-left">
+           Necesito ser autosuficiente para no depender de la gente mala - 
+           Es necesario Hacer N40%
         </Text>
 
         <Text className="font-bold text-white text-left">
