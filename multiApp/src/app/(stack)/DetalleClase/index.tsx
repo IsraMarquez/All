@@ -217,18 +217,16 @@ const DetalleClase = () => {
         if (Platform.OS === "web") {
           return (
             <View>
-              <iframe
+              <video
                 src={url}
-                width="100%"
-                height="100%"
+                loop
+                autoPlay
+                controls
                 style={{
-                  border: "none",
                   maxWidth: "640px",
                   height: "360px",
                   alignSelf: "center",
                 }}
-                allowFullScreen
-                title="Video SharePoint Web"
               />
             </View>
           );
