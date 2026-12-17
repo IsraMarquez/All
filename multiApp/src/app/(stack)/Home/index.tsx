@@ -1429,7 +1429,7 @@ const Home = () => {
         </View>
 
         <Text className="font-bold text-white text-left">
-           (Vertical-Sincronizada) - Espiral - Varias veces al día
+           (Vertical-Sincronizada) - Espiral - Varias veces al día - Quedate solo con lo que necesitas en esta vida - En la siguiente vida se quitaran varias de estas cosas
         </Text>
         <Text className="font-bold text-white text-left">
            Necesito ser autosuficiente para no depender de la gente mala - 
