@@ -1437,7 +1437,7 @@ const Home = () => {
         </Text>
 
         <Text className="font-bold text-white text-left">
-           Distracciones: (Youtube-JuegosVR-Peliculas...N4%)
+           Distracciones-Alejate: (Youtube-JuegosVR-Peliculas...N4%)
         </Text>
         {/* Cambio de red */}
         
