@@ -126,9 +126,9 @@ const Home = () => {
           <Text className="flex-[4] font-bold text-white text-left">
             QQB Para Mi (Me Gusta 60%) - Palabras de Vida 60%
           </Text>
-          <Text className="flex-[2] font-bold text-white text-left">FamEH</Text>
+          <Text className="flex-[2] font-bold text-white text-left">FamEH </Text>
           <Text className="flex-[2] font-bold text-white text-left">
-            FamExtEH
+            FamExtEH (Conciente Entorno)
           </Text>
           <Text className="flex-[1] font-bold text-white text-left">
             Automatizar-Medido N40%
@@ -1429,7 +1429,10 @@ const Home = () => {
         </View>
 
         <Text className="font-bold text-white text-left">
-           (Vertical-Sincronizada) - Espiral - Varias veces al día - Quedate solo con lo que necesitas en esta vida - En la siguiente vida se quitaran varias de estas cosas
+           (Vertical-Sincronizada) - Espiral - Varias veces al día (Un poco cada vez) N40%
+        </Text>
+        <Text className="font-bold text-white text-left">
+           Quedate solo con lo que necesitas en esta vida - En la siguiente vida se quitaran varias de estas cosas
         </Text>
         <Text className="font-bold text-white text-left">
            Necesito ser autosuficiente para no depender de la gente mala - 
