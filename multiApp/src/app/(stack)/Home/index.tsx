@@ -183,7 +183,7 @@ const Home = () => {
               >
               {/* <br/> */}
               <Text className="font-bold text-amber-600 text-left">
-                😁 Div-PreEntContex-Plan(Algoritmo)
+                😁 Div-PrePlan(Algoritmo)Contex
               </Text>
             </Pressable>
             {/* <Pressable
@@ -339,7 +339,7 @@ const Home = () => {
             >
               {/* <br/> */}
               <Text className="font-bold text-amber-600 text-left">
-                ❤️ Div-PreEntContex-Plan(Algoritmo)
+                ❤️ Div-PrePlan(Algoritmo)Contex
               </Text>
             </Pressable>
             <Text className="flex-[2] font-bold bg-violet-800 text-amber-800 text-left">
@@ -493,7 +493,7 @@ const Home = () => {
             >
               {/* <br/> */}
               <Text className="font-bold text-amber-400 text-left">
-                💵 Div-Pre(Vertical-Sincro)-IAEntenderContex-Plan(Algoritmo) (Master)
+                💵 Div-PrePlan(Algoritmo) Entender:GeneralCurso-IAEspecifico (Vertical-Sincro) (Master)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-violet-800 font-bold text-amber-800 text-left">
@@ -635,7 +635,7 @@ const Home = () => {
             >
               {/* <br/> */}
               <Text className="font-bold text-amber-400 text-left">
-                🎮 Div-Pre(Vertical-Sincro)-IAEntenderContex-Plan(Algoritmo) (Espe)
+                🎮 Div-PrePlan(Algoritmo) Entender:GeneralCurso-IAEspecifico (Vertical-Sincro) (Espe)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-red-800 font-bold text-red-950 text-left">
@@ -779,7 +779,7 @@ const Home = () => {
             >
               {/* <br/> */}
               <Text className="font-bold text-amber-400 text-left">
-                🛩️ Div-Pre(Vertical-Sincro)-IAEntenderContex-Plan(Algoritmo) (Espe)
+                🛩️ Div-PrePlan(Algoritmo) Entender:GeneralCurso-IAEspecifico (Vertical-Sincro) (Espe)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-red-800 font-bold text-red-950 text-left">
@@ -923,7 +923,7 @@ const Home = () => {
             >
               {/* <br/> */}
               <Text className="font-bold text-amber-400 text-left">
-                📚 Div-Pre(Vertical-Sincro)-IAEntenderContex-Plan(Algoritmo) (Ing/Lic)
+                📚 Div-PrePlan(Algoritmo) Entender:GeneralCurso-IAEspecifico (Vertical-Sincro) (Ing/Lic)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-yellow-800 font-bold text-amber-950 text-left">
@@ -1065,7 +1065,7 @@ const Home = () => {
             >
               {/* <br/> */}
               <Text className="font-bold text-amber-400 text-left">
-                📱 Div-Pre(Vertical-Sincro)-IAEntenderContex-Plan(Algoritmo) (Ing/Lic)
+                📱 Div-PrePlan(Algoritmo) Entender:GeneralCurso-IAEspecifico (Vertical-Sincro) (Ing/Lic)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-yellow-800 font-bold text-amber-950 text-left">
@@ -1207,7 +1207,7 @@ const Home = () => {
             >
               {/* <br/> */}
               <Text className="font-bold text-amber-400 text-left">
-                🍎 Div-Pre(Vertical-Sincro)-IAEntenderContex-Plan(Algoritmo) (Cur)
+                🍎 Div-PrePlan(Algoritmo) Entender:GeneralCurso-IAEspecifico (Vertical-Sincro) (Cur)
               </Text>
             </Pressable>
             <Text className="flex-[2] font-bold bg-green-800 text-amber-800 text-left">
@@ -1339,7 +1339,7 @@ const Home = () => {
             >
               {/* <br/> */}
               <Text className="font-bold text-amber-400 text-left">
-                🏀 Div-Pre(Vertical-Sincro)-IAEntenderContex-Plan(Algoritmo) (Cur)
+                🏀 Div-PrePlan(Algoritmo) Entender:GeneralCurso-IAEspecifico (Vertical-Sincro) (Cur)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-green-800 font-bold text-amber-800 text-left">
