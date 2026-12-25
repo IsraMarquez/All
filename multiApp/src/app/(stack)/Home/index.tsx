@@ -208,7 +208,7 @@ const Home = () => {
               onPress={() => manejarPresion(1, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Evidencia-Alpha)
+                SimMicro-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
                         {/* <Pressable
@@ -359,7 +359,7 @@ const Home = () => {
               onPress={() => manejarPresion(2, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Evidencia-Alpha)
+                SimMicro-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-violet-800 font-bold text-gray-800 text-left">
@@ -513,7 +513,7 @@ const Home = () => {
               onPress={() => manejarPresion(3, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Evidencia-Alpha)
+                SimMicro-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-violet-800 font-bold text-gray-800 text-left">
@@ -655,7 +655,7 @@ const Home = () => {
               onPress={() => manejarPresion(4, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Evidencia-Alpha)
+                SimMicro-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-red-800 font-bold text-gray-800 text-left">
@@ -799,7 +799,7 @@ const Home = () => {
               onPress={() => manejarPresion(5, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Evidencia-Alpha)
+                SimMicro-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-red-800 font-bold text-gray-800 text-left">
@@ -943,7 +943,7 @@ const Home = () => {
               onPress={() => manejarPresion(6, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Evidencia-Alpha)
+                SimMicro-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-yellow-800 font-bold text-gray-800 text-left">
@@ -1085,7 +1085,7 @@ const Home = () => {
               onPress={() => manejarPresion(7, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Evidencia-Alpha)
+                SimMicro-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-yellow-800 font-bold text-gray-800 text-left">
@@ -1227,7 +1227,7 @@ const Home = () => {
               onPress={() => manejarPresion(8, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Evidencia-Alpha)
+                SimMicro-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-green-800 font-bold text-gray-800 text-left">
@@ -1359,7 +1359,7 @@ const Home = () => {
               onPress={() => manejarPresion(9, '/CursosScreen')}
             >
               <Text className="font-bold text-lime-400 text-left">
-                Sim-ProRutRapAde (Evidencia-Alpha)
+                SimMicro-ProRutRapAde (Evidencia-Alpha)
               </Text>
             </Pressable>
             <Text className="flex-[2] bg-green-800 font-bold text-gray-800 text-left">
@@ -1429,7 +1429,7 @@ const Home = () => {
         </View>
 
         <Text className="font-bold text-white text-left">
-           (Vertical-Sincronizada) - Espiral - Varias veces al día (Un poco cada vez) N40%
+           Lo mejor que se pueda (Vertical-Sincronizada) - Espiral - Varias veces al día (Un poco cada vez) N40%
         </Text>
         <Text className="font-bold text-white text-left">
            Quedate solo con lo que necesitas en esta vida - En la siguiente vida se quitaran varias de estas cosas
