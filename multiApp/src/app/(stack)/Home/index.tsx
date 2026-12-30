@@ -120,11 +120,11 @@ const Home = () => {
       {/* Encabezado */}
       <View className="border border-white rounded-lg overflow-hidden m-1">
         <Text className="font-bold text-white text-left">
-          Horizontal - De aquí -> a la muerte -> a la Eternidad 60%
+          Horizontal - De aquí -> Todo lo que tenia (El tiempo es limitado) -> a la Eternidad 60%
         </Text>
         <View className="flex-row bg-black p-0.5">
           <Text className="flex-[4] font-bold text-white text-left">
-            QQB Para Mi (Me Gusta 60%) - Palabras de Vida 60%
+            QQB Para Mi (Lo que realmente te gusta 60% - buscar la forma que te guste - No te gusta N40%) - Palabras de Vida 60%
           </Text>
           <Text className="flex-[2] font-bold text-white text-left">FamEH </Text>
           <Text className="flex-[2] font-bold text-white text-left">
@@ -1429,7 +1429,11 @@ const Home = () => {
         </View>
 
         <Text className="font-bold text-white text-left">
-           Lo mejor que se pueda (Vertical-Sincronizada) - Espiral - Varias veces al día (Un poco cada vez) N40%
+           Lo mejor que se pueda (Vertical-Sincronizada) - Espiral - Varias veces al día (Un poco cada vez) - Por adelantado (Semana->Mes->Año) 60%
+        </Text>
+        <Text className="font-bold text-white text-left">
+           Si es para ti, tu decides (Relajate con cosas buenas)60% 
+           por ej Fis: cardio, lavando trastes, cocinando, recogiendo, baño, basket, box 60%
         </Text>
         <Text className="font-bold text-white text-left">
            Quedate solo con lo que necesitas en esta vida - En la siguiente vida se quitaran varias de estas cosas
