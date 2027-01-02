@@ -124,14 +124,14 @@ const Home = () => {
         </Text>
         <View className="flex-row bg-black p-0.5">
           <Text className="flex-[4] font-bold text-white text-left">
-            QQB Para Mi (Lo que realmente te gusta 60% - buscar la forma que te guste - No te gusta N40%) - Palabras de Vida 60%
+            QQB Para Mi Autosuf (LQRealmente TGusta 60%- buscar la forma TGuste - No TGusta N40%) - Palabras de Vida 60%
           </Text>
           <Text className="flex-[2] font-bold text-white text-left">FamEH </Text>
           <Text className="flex-[2] font-bold text-white text-left">
             FamExtEH (Conciente Entorno)
           </Text>
           <Text className="flex-[1] font-bold text-white text-left">
-            Automatizar-Medido N40%
+            RInvAutomat-Medido N40%
           </Text>
         </View>
       </View>
